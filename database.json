@@ -4,7 +4,7 @@
     "database_version": 1,
     "format": "json",
     "description": "Base persistente do app comercial",
-    "ultima_atualizacao": "2026-12-03T18:46:54",
+    "ultima_atualizacao": "2026-12-03T18:57:41",
     "ultimo_usuario": "celso",
     "veiculo_planilha_importada_v1": true,
     "veiculo_planilha_importada_v1_qtd": 199,
@@ -44176,15 +44176,15 @@
       "telefone1": "(11) 97222-1028",
       "telefone2": "",
       "telefone3": "",
-      "status": "EM ANDAMENTO",
-      "observacao_atual": "Cliente tem intenção de integração de sistemas com a Azul, solcitou uma tabela para inserir valores, destinos e prazos no sistema dele, e gostaria de uma reunião com TI para verificar se tem como fazer a integração com o sistema deles",
+      "status": "RETORNO AGENDADO",
+      "observacao_atual": "Envieie as tabelas e o LUcas vai colocar no sistema dele e vai querer marcar com nossa equipe de TI pata tentar integração",
       "data_primeiro_contato": "2026-11-19",
       "criado_em": "2026-11-04T18:04:31",
       "origem": "Cobrar retorno em 24h",
-      "retorno_apos_seq": 3597,
-      "data_agendamento": null,
-      "agendamento_pendente": 0,
-      "proxima_acao": "🔥 Em andamento"
+      "retorno_apos_seq": null,
+      "data_agendamento": "2026-12-16",
+      "agendamento_pendente": 1,
+      "proxima_acao": "Cobrar retorno / novo contato"
     }
   ],
   "contatos": [
@@ -110890,6 +110890,20 @@
       "data_proxima_acao": "2026-12-16",
       "criado_em": "2026-12-03T18:46:49",
       "seq_global": 3446,
+      "usuario": "celso"
+    },
+    {
+      "id": 4867,
+      "empresa_id": 2550,
+      "data_contato": "2026-12-03",
+      "tipo_contato": "WHATSAPP",
+      "resultado": "CLIENTE RESPONDEU",
+      "status_novo": "RETORNO AGENDADO",
+      "observacao": "Envieie as tabelas e o LUcas vai colocar no sistema dele e vai querer marcar com nossa equipe de TI pata tentar integração",
+      "proxima_acao": "Cobrar retorno / novo contato",
+      "data_proxima_acao": "2026-12-16",
+      "criado_em": "2026-12-03T18:57:41",
+      "seq_global": 3447,
       "usuario": "celso"
     }
   ],
