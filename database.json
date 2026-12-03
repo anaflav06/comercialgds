@@ -4,7 +4,7 @@
     "database_version": 1,
     "format": "json",
     "description": "Base persistente do app comercial",
-    "ultima_atualizacao": "2026-12-03T12:23:35",
+    "ultima_atualizacao": "2026-12-03T12:23:53",
     "ultimo_usuario": "celso",
     "veiculo_planilha_importada_v1": true,
     "veiculo_planilha_importada_v1_qtd": 199,
@@ -14451,15 +14451,15 @@
       "telefone1": "(34) 99868-4464",
       "telefone2": "(34) 99644-6450",
       "telefone3": "(34) 3217-5859",
-      "status": "SEM RETORNO",
-      "observacao_atual": "ATUALIZADO 13/08/2026",
+      "status": "SEM INTERESSE",
+      "observacao_atual": "Finalizado manualmente na fila.",
       "data_primeiro_contato": "2026-07-06",
       "criado_em": "2026-08-13T18:21:57",
       "origem": "PLANILHA INICIAL",
       "retorno_apos_seq": null,
       "data_agendamento": null,
       "agendamento_pendente": 0,
-      "proxima_acao": null
+      "proxima_acao": ""
     },
     {
       "id": 849,
@@ -110624,6 +110624,20 @@
       "data_proxima_acao": null,
       "criado_em": "2026-12-03T12:23:35",
       "seq_global": 3427,
+      "usuario": "celso"
+    },
+    {
+      "id": 4848,
+      "empresa_id": 848,
+      "data_contato": "2026-12-03",
+      "tipo_contato": "FINALIZAÇÃO RÁPIDA",
+      "resultado": "SEM INTERESSE",
+      "status_novo": "SEM INTERESSE",
+      "observacao": "Finalizado manualmente na fila.",
+      "proxima_acao": "",
+      "data_proxima_acao": null,
+      "criado_em": "2026-12-03T12:23:53",
+      "seq_global": 3428,
       "usuario": "celso"
     }
   ],
