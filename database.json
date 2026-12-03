@@ -4,7 +4,7 @@
     "database_version": 1,
     "format": "json",
     "description": "Base persistente do app comercial",
-    "ultima_atualizacao": "2026-12-03T18:57:41",
+    "ultima_atualizacao": "2026-12-03T18:57:45",
     "ultimo_usuario": "celso",
     "veiculo_planilha_importada_v1": true,
     "veiculo_planilha_importada_v1_qtd": 199,
@@ -44184,7 +44184,8 @@
       "retorno_apos_seq": null,
       "data_agendamento": "2026-12-16",
       "agendamento_pendente": 1,
-      "proxima_acao": "Cobrar retorno / novo contato"
+      "proxima_acao": "Cobrar retorno / novo contato",
+      "proxima_acao_em": "2026-12-16T18:56"
     }
   ],
   "contatos": [
