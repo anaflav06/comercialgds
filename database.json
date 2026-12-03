@@ -4,7 +4,7 @@
     "database_version": 1,
     "format": "json",
     "description": "Base persistente do app comercial",
-    "ultima_atualizacao": "2026-12-03T18:57:45",
+    "ultima_atualizacao": "2026-12-03T18:58:25",
     "ultimo_usuario": "celso",
     "veiculo_planilha_importada_v1": true,
     "veiculo_planilha_importada_v1_qtd": 199,
@@ -44177,7 +44177,7 @@
       "telefone2": "",
       "telefone3": "",
       "status": "RETORNO AGENDADO",
-      "observacao_atual": "Envieie as tabelas e o LUcas vai colocar no sistema dele e vai querer marcar com nossa equipe de TI pata tentar integração",
+      "observacao_atual": "Enviei as tabelas e o Lucas vai colocar no sistema dele e vai querer marcar com nossa equipe de TI pata tentar integração",
       "data_primeiro_contato": "2026-11-19",
       "criado_em": "2026-11-04T18:04:31",
       "origem": "Cobrar retorno em 24h",
@@ -44185,7 +44185,8 @@
       "data_agendamento": "2026-12-16",
       "agendamento_pendente": 1,
       "proxima_acao": "Cobrar retorno / novo contato",
-      "proxima_acao_em": "2026-12-16T18:56"
+      "proxima_acao_em": "2026-12-16T18:56",
+      "numero_cotacao": "nan"
     }
   ],
   "contatos": [
