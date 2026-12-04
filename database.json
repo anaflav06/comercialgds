@@ -4,7 +4,7 @@
     "database_version": 1,
     "format": "json",
     "description": "Base persistente do app comercial",
-    "ultima_atualizacao": "2026-12-04T17:51:34",
+    "ultima_atualizacao": "2026-12-04T17:53:32",
     "ultimo_usuario": "celso",
     "veiculo_planilha_importada_v1": true,
     "veiculo_planilha_importada_v1_qtd": 199,
@@ -1333,10 +1333,10 @@
       "id": 78,
       "documento": "28.812.817/0001-83",
       "nome": "MAKTUBLAB COMERCIO DE MATERIAIS PARA LABORATORIO LTDA",
-      "telefone1": "(11) 99101-1190",
+      "telefone1": "",
       "telefone2": "(11) 95321-9053",
       "telefone3": "",
-      "status": "AGUARDANDO CLIENTE",
+      "status": "2ª TENTATIVA SEM RETORNO",
       "observacao_atual": "",
       "data_primeiro_contato": "2026-04-29",
       "criado_em": "2026-08-13T18:21:57",
@@ -1344,7 +1344,9 @@
       "retorno_apos_seq": null,
       "data_agendamento": null,
       "agendamento_pendente": 0,
-      "proxima_acao": null
+      "proxima_acao": "nan",
+      "email": "",
+      "numero_cotacao": "nan"
     },
     {
       "id": 79,
