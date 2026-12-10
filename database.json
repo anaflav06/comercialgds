@@ -4,7 +4,7 @@
     "database_version": 1,
     "format": "json",
     "description": "Base persistente do app comercial",
-    "ultima_atualizacao": "2026-12-10T15:03:09",
+    "ultima_atualizacao": "2026-12-10T15:05:05",
     "ultimo_usuario": "celso",
     "veiculo_planilha_importada_v1": true,
     "veiculo_planilha_importada_v1_qtd": 199,
@@ -43417,7 +43417,7 @@
       "data_primeiro_contato": "2026-11-10",
       "criado_em": "2026-10-28T18:16:25",
       "origem": "IMPORTAÇÃO EM LOTE",
-      "retorno_apos_seq": 3596,
+      "retorno_apos_seq": 3797,
       "data_agendamento": null,
       "agendamento_pendente": 0,
       "proxima_acao": "⏳ Aguardar cliente",
@@ -113006,6 +113006,20 @@
       "data_proxima_acao": null,
       "criado_em": "2026-12-10T15:03:09",
       "seq_global": 3596,
+      "usuario": "celso"
+    },
+    {
+      "id": 5017,
+      "empresa_id": 2509,
+      "data_contato": "2026-12-10",
+      "tipo_contato": "WHATSAPP",
+      "resultado": "AGUARDANDO CLIENTE",
+      "status_novo": "AGUARDANDO CLIENTE",
+      "observacao": "",
+      "proxima_acao": "⏳ Aguardar cliente",
+      "data_proxima_acao": null,
+      "criado_em": "2026-12-10T15:05:05",
+      "seq_global": 3597,
       "usuario": "celso"
     }
   ],
