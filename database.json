@@ -4,7 +4,7 @@
     "database_version": 1,
     "format": "json",
     "description": "Base persistente do app comercial",
-    "ultima_atualizacao": "2026-12-17T13:05:12",
+    "ultima_atualizacao": "2026-12-17T13:05:16",
     "ultimo_usuario": "celso",
     "veiculo_planilha_importada_v1": true,
     "veiculo_planilha_importada_v1_qtd": 199,
@@ -19516,7 +19516,7 @@
       "proxima_acao": "Cobrar retorno / novo contato",
       "email": "",
       "numero_cotacao": "nan",
-      "proxima_acao_em": "2026-12-16T18:58"
+      "proxima_acao_em": "2027-01-20T13:00"
     },
     {
       "id": 1142,
