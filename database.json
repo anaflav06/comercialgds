@@ -4,7 +4,7 @@
     "database_version": 1,
     "format": "json",
     "description": "Base persistente do app comercial",
-    "ultima_atualizacao": "2026-12-17T13:30:55",
+    "ultima_atualizacao": "2026-12-17T13:32:30",
     "ultimo_usuario": "celso",
     "veiculo_planilha_importada_v1": true,
     "veiculo_planilha_importada_v1_qtd": 199,
@@ -122343,7 +122343,7 @@
       "data": "2026-12-16",
       "placa": "FMZ0A92",
       "km_inicial": 249479,
-      "km_final": 249534,
+      "km_final": 249546,
       "tipo_uso": "TICLOG CPQ08",
       "motivo": "ASSINAR AS FÉRIAS E DEIXAR O VEÍCULO PARA USO DE CPQ08",
       "motivo_original": "ASSINAR AS FÉRIAS E DEIXAR O VEÍCULO PARA USO DE CPQ08",
@@ -122365,7 +122365,9 @@
       "origem": "APP",
       "criado_em": "2026-12-17T13:30:55",
       "usuario": "celso",
-      "id_importacao": null
+      "id_importacao": null,
+      "atualizado_em": "2026-12-17T13:32:30",
+      "atualizado_por": "celso"
     }
   ],
   "veiculo_tipos": {
