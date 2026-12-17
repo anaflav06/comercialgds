@@ -4,7 +4,7 @@
     "database_version": 1,
     "format": "json",
     "description": "Base persistente do app comercial",
-    "ultima_atualizacao": "2026-12-17T18:15:36",
+    "ultima_atualizacao": "2026-12-17T18:16:13",
     "ultimo_usuario": "celso",
     "veiculo_planilha_importada_v1": true,
     "veiculo_planilha_importada_v1_qtd": 199,
@@ -873,15 +873,15 @@
       "telefone1": "(61) 99870-2703",
       "telefone2": "(11) 93765-0282",
       "telefone3": "",
-      "status": "SEM RETORNO",
+      "status": "AGUARDANDO CLIENTE",
       "observacao_atual": "",
       "data_primeiro_contato": "2026-04-27",
       "criado_em": "2026-08-13T18:21:57",
       "origem": "PLANILHA INICIAL",
-      "retorno_apos_seq": null,
+      "retorno_apos_seq": 3869,
       "data_agendamento": null,
       "agendamento_pendente": 0,
-      "proxima_acao": null
+      "proxima_acao": "AGUARDANDO RESPOSTA"
     },
     {
       "id": 52,
@@ -114014,6 +114014,20 @@
       "data_proxima_acao": null,
       "criado_em": "2026-12-17T18:15:36",
       "seq_global": 3668,
+      "usuario": "celso"
+    },
+    {
+      "id": 5089,
+      "empresa_id": 51,
+      "data_contato": "2026-12-17",
+      "tipo_contato": "WHATSAPP",
+      "resultado": "MENSAGEM ENVIADA / AGUARDANDO RESPOSTA",
+      "status_novo": "AGUARDANDO CLIENTE",
+      "observacao": "",
+      "proxima_acao": "AGUARDANDO RESPOSTA",
+      "data_proxima_acao": null,
+      "criado_em": "2026-12-17T18:16:13",
+      "seq_global": 3669,
       "usuario": "celso"
     }
   ],
